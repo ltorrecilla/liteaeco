@@ -955,6 +955,8 @@ window.PAGE_I18N = {
     clsNdModelATip: "One model (against everything, or against the partners chosen below)",
     clsNdStatusTip: "Status filter (shared with Model Coordination)",
     clsNeedTwo: "Load at least two models (IFC Coordination) to build the matrix.",
+    clsNeedOne: "Load a model (IFC Coordination) to build the matrix.",
+    clsSelfTip: "Clashes between elements inside this model",
     clsNext: "Next",
     clsNoLevel: "(no level)",
     clsNoMatch: "No clashes match.",
