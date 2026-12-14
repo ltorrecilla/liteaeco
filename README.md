@@ -3,9 +3,9 @@
   |
   <a href="https://liteaeco.com/news/">News</a>
   |
-  <a href="https://liteaeco.com/info/About.html">About</a>
+  <a href="https://liteaeco.com/info/about.html">About</a>
   |
-  <a href="https://liteaeco.com/info/FAQs.html">FAQ</a>
+  <a href="https://liteaeco.com/info/faqs.html">FAQ</a>
   |
   <a href="https://liteaeco.com/info/fund.html">Support</a>
 </p>
